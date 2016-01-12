@@ -117,13 +117,17 @@ Het kan geen kwaad dit meerdere keren te draaien.
 Een feedback macro *postprocessor*. Laat ergens in je feedback snippets
 achter van de vorm: (alles op een nieuwe regel)
 
-'''$foo:
+```
+$foo:
 Foo!
-$'''
+$
+```
 
 Dan kan je op elke andere plek 
 
-'''$foo'''
+```
+$foo
+```
 
 opschrijven, en wordt dit vervangen met "Foo!". Je kan ook dit soort macros achteraf definieren; pol.sh presenteert je dan met een editor om dit te doen.
 
