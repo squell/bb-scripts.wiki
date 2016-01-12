@@ -1,10 +1,10 @@
 =============================
-AUTOMATISCHE CONFIGURATIE
+### AUTOMATISCHE CONFIGURATIE
 
 Draai wizard.sh en beantwoord de gestelde vragen.
 
 =============================
-HANDMATIGE CONFIGURATIE
+### HANDMATIGE CONFIGURATIE
 
 1. verdeel.sh
 
@@ -26,7 +26,7 @@ HANDMATIGE CONFIGURATIE
 Idem met upload.sh, als je deze rechtstreeks uit je git repository wil draaien.
 
 =============================
-DISCLAIMER
+### DISCLAIMER
 
 Hierna zou je in normaal gebruik genoeg moeten hebben aan 'verdeel.sh' en 'feedback.sh'. Gebruik de rest alleen als je weet wat ze doen.
 
@@ -37,12 +37,12 @@ BSD/OS X: werkt niet atm. verdeel.sh gebruikt een paar GNU extensies in sed; por
 Als dit erg gewenst is kan ik voor'n tegenprestatie de scripts wél porten.
 
 =============================
-NOG EEN DISCLAIMER
+### NOG EEN DISCLAIMER
 
 Het BlackBoard-gedeelte van deze scripts communiceren met'n website door, basically, HTML te parseren met regexes. Just cross your fingers.
 
 =============================
-MINI DOC
+### MINI DOC
 
 De scripts die je nodig hebt (verdeel.sh, feedback.sh) zijn semi-interactief en bedoeld om gebruiksvriendelijk te zijn. Meestal een kwestie van "gewoon draaien", dus.
 
