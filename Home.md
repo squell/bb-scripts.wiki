@@ -119,6 +119,7 @@ achter van de vorm: (alles op een nieuwe regel)
 
 $foo:
 Foo!
+
 $
 
 Dan kan je op elke andere plek 
