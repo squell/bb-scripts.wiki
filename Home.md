@@ -122,7 +122,7 @@ Deze worden niet in de automatische workflow aangeroepen, maar zijn wel nuttig e
 
 assignta.sh
 -----------
-This script makes group_ files based on a grade column in Blackboard. Some teachers like to make a grade 'group' which stores to which group people belong. This then fetches that information, and allows the distributor of the assignments to assign each group to a fixed assistant by making group_ files.
+This script makes group_ files based on a grade column in Blackboard. Some teachers like to make a grade 'group' which stores to which group people belong. This then fetches that information, and allows the distributor of the assignments to assign each group to a fixed assistant by making `group_$assistent` files.
 
 rgrade.sh
 ---------
