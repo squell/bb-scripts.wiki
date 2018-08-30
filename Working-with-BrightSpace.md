@@ -11,7 +11,7 @@ very uncommon use case, as it is possible to instruct BrightSpace to only keep t
 Select the users/submissions you want to download the submissions from, then hit `Download`
 
 *FUN FACT*: The unique username (i.e. student number) is not part of the folder names used in the .zip file
-that you get. Let's hope you don't get too any Daan De Jong's or Jan Jansen's in your course! :)
+that you get. Let's hope you don't get too any Daan De Jong's or Jan Jansen's in your course!
 
 
 How do I give feedback?
