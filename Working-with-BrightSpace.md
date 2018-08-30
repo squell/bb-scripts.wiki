@@ -1,15 +1,17 @@
-How do I download assigments as a single zip?
+**As they say on Wikipedia: _be bold._ If you notice errors, omissions, ambiguities, edit this.**
+
+How do I download assignments as a single zip?
 =============================================
 Activities -> Assignments; click on the assignment you want. 
 
 The difference between the `Users`/`Submissions` tabs are minor: the latter allows you to select
-individual submissions if a user submitted multiple ones - which is a very uncommon use case, as it is
-possible to instruct BrightSpace to only keep the most recent submission.
+individual submissions whenever a user has submitted multiple ones --- which seems to me to be a
+very uncommon use case, as it is possible to instruct BrightSpace to only keep the most recent submission.
 
-Select the users/submissions you want the submissions from, then hit `Download`
+Select the users/submissions you want to download the submissions from, then hit `Download`
 
-Note that the Username (Student number) is not part of the folder names you get. 
-Let's hope you don't get too any Daan De Jong's or Jan Jansen's in your course! :)
+*FUN FACT*: The unique username (i.e. student number) is not part of the folder names used in the .zip file
+that you get. Let's hope you don't get too any Daan De Jong's or Jan Jansen's in your course! :)
 
 
 How do I give feedback?
@@ -23,19 +25,19 @@ Hit `Add Feedback files`.
 
 Drop the .zip in there and you will be done.
 
-**NOTE** Giving feedback is distinct from entering grades. Read below on how to do that.
+*NOTE*: Giving feedback is distinct from entering grades. Read below on how to do that.
 
-**IMPORTANT** This will put the feedback into "Draft" status. To make sure your students see the feedback,
+**IMPORTANT**: This will put the feedback into "Draft" status. To make sure your students see the feedback,
 you need to press `Publish feedback` as well. However, after that point, re-uploading a .zip will not change
-the feedback for students for whihc feedback has already been published; to edit feedback for those students,
+the feedback for students for whom feedback has already been published; to edit feedback for those students,
 need to go to the individual Submission folder for those students and `Retract` or `Update` the feedback, which
-is more manual labour.
+is a more intensive manual process.
 
-TL;DR: Do not casually press `Publish feedback` for multiple students.
+(**TL;DR:** One does not _casually_ press `Publish feedback` for multiple students.)
 
 
-How do Ig get user information (i.e. email addresses, group info?)
-==================================================================
+How do I get user information (i.e. email addresses, group info?)
+=================================================================
 Administration -> Grades -> Enter Grades: `Export`
 
 Select the fields you want. The *Org Defined ID* and *Username* seem to be identical
