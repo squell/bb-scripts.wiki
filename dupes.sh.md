@@ -1,7 +1,7 @@
 Usage
 =====
 > ```sh
-> dupes.sh [dir] ...
+> dupes.sh [dir1] [dir2] ... [dirN]
 > ```
 
 `dupes.sh` is called from `verdeel.sh`, and so you may not need to run it yourself directly.
