@@ -8,4 +8,4 @@ Usage
 
 Description
 ===========
-That zip file you get from BrightSpace will contain an `index.html` containing the students' comments about their submissions. This simple script unzips such a zip file, converting that information into individual `comments.txt` files inside each submission folder.
+That zip file you get from BrightSpace will contain an `index.html` containing the students' comments about their submissions. This simple script unzips such a zip file, converting that information into individual `#comments.txt` files inside each submission folder.
