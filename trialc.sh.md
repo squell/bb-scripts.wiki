@@ -10,7 +10,8 @@ Description
 ===========
 Find C/C++/Java programs in each directory; and subsequently:
 
-* For C/C++ programs, use `gcc` to perform some static checks only (note: lilo does not offer `clang`!)
+* For C/C++ programs, use `gcc` to perform some static checks only
+  (lilo does not offer `clang`!)
 
 * For Java code, run `jarify.sh` to create a .jar file
 
