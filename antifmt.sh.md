@@ -1,7 +1,7 @@
 Usage
 =====
 > ```sh
-> antifmt.sh [dir] ...
+> antifmt.sh [dir1] [dir2] ... [dirN]
 > ```
 
 `antifmt.sh` is called from `verdeel.sh`, and so you may not need to run it yourself directly.
