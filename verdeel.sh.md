@@ -18,6 +18,6 @@ Description
 ===========
 This script is both interactive, and a wrapper script for the various non-interactive sub-scripts. 
 
-When you have obtained a .zip file containing submissions that need to be graded (see [[Working with Brightspace]]), run this script from within the directory containing that file. It will ask you for confirmation on what .zip file to use.
+When you have obtained a .zip file containing submissions that need to be graded (see [[How to do common tasks with BrightSpace]]), run this script from within the directory containing that file. It will ask you for confirmation on what .zip file to use.
 
 It will then perform various task (see [[hak3.sh]], [[antifmt.sh]], [[trialc.sh]], etc...), and send an email to every teaching assistent with their share of the work.
