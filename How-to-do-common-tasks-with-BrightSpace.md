@@ -2,7 +2,7 @@
 
 How do I download assignments as a single zip?
 =============================================
-Activities -> Assignments; click on the assignment you want. 
+`Activities → Assignments`; click on the assignment you want. 
 
 The difference between the `Users`/`Submissions` tabs are minor: the latter allows you to select
 individual submissions whenever a user has submitted multiple ones --- which seems to me to be a
@@ -19,7 +19,7 @@ How do I give feedback?
 Re-zip the directory structure you downloaded (in the previous step), after making sure that it
 contains everything that you want to have sent back to the student.
 
-Activities -> Assignments; click on the assignment you want to provide feedback
+`Activities → Assignments`; click on the assignment you want to provide feedback
 
 Hit `Add Feedback files`.
 
@@ -38,7 +38,7 @@ is a more intensive manual process.
 
 How do I get user information (i.e. email addresses, group info?)
 =================================================================
-Administration -> Grades -> Enter Grades: `Export`
+`Administration → Grades → Enter Grades`: then `Export`
 
 Select the fields you want. The *Org Defined ID* and *Username* seem to be identical
 (both are basically the student number with a hashtag in front), so just pick one.
@@ -56,6 +56,6 @@ How to enter many grades at once?
 =================================
 Follow the steps in the previous question, enter the grades in the spreadsheet, then:
 
-Administration -> Grades -> Enter Grades: `Import`
+`Administration → Grades → Enter Grades`: `Import`
 
 Ignore the 'Sample'. Just upload your modified .csv file.
