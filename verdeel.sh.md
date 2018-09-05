@@ -12,7 +12,7 @@ There are two things you **need** to edit in this script.
 
 1. A list of teaching assistants and their email addresses. Use the syntax provided. Note that names for teaching assistants are just aliases and not shown to students (and should be valid folder names)
 
-2. A "SUBJECT" line which will be used in emails sent by this script to your teaching assistants.
+2. A "SUBJECT" line which will be used in emails sent by this script to your teaching assistants. This is a good place to put your course name.
 
 Description
 ===========
