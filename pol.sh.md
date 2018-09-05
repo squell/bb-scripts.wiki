@@ -8,7 +8,7 @@ This script is not run automatically, but you may (or may not) find it useful.
 
 Description
 ===========
-A feedback macro postprocessor. When you decide to use it, you can leave comments of the special form:
+A feedback macro postprocessor. When you decide to use it, you can leave comments in text files of the special form:
 
 ```
 $foo:
@@ -17,7 +17,7 @@ $
 
 ```
 
-When you the think 'Foo!' is something that applies to more than one student. This syntax defines the feedback `$foo`.
+When you the think 'Foo!' is something that applies to more than one submission. This syntax defines the feedback `$foo`.
 
 Then, later on, you can reference this feedback by simply mentioning:
 
