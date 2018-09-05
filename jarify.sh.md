@@ -8,7 +8,7 @@ Usage
 
 Description
 ===========
-Every directory given as an argument is inspected for Java code (without considering. into subdirectories). It then tries to guess what the `main()` function is and compiles a `runme.jar` so you can test-run the submitted code.
+Every directory given as an argument is inspected for Java code (*without considering any subdirectories*). It then tries to guess what the `main()` function is and compiles a `runme.jar` so you can test-run the submitted code.
 
 If you provide no arguments, it tries to (re)compile the current working directory.
 
