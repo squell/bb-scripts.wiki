@@ -13,7 +13,7 @@ When given _N_ arguments, this script randomly sorts **all subdirectories (of th
 > ```bash
 > $ ls -F
 > s1/ s2/  s3/  s4/  s5/  s6/
-> $ bb-scripts/hak3.sh hugin munin
+> $ ~/bb-scripts/hak3.sh hugin munin
 > $ find
 > .
 > ./munin
