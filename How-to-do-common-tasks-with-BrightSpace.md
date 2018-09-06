@@ -58,4 +58,4 @@ Follow the steps in the previous question, enter the grades in the spreadsheet, 
 
 `Administration → Grades → Enter Grades`: `Import`
 
-Ignore the 'Sample'. Just upload your modified .csv file.
+Ignore the 'Sample'. Just upload your modified .CSV or .XLSX file.
