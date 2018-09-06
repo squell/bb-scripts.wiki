@@ -49,7 +49,7 @@ Under *User Details*, just tick everything.
 
 Then select, under _Choose Grades To Export_, any grade items you might want as well.
 
-Then hit `Export to CSV`.
+Then hit `Export to CSV` or `Export to Excel`.
 
 
 How to enter many grades at once?
