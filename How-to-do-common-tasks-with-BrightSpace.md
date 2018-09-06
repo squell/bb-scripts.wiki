@@ -12,9 +12,10 @@ Select the users/submissions you want to download the submissions from, then hit
 
 **NOTE**: Selecting 'All students' will only select those shown; so make sure to also select `200 per page` on the bottom of the page. For courses with more than 200 students, there is no way to download them all at once. :(
 
-*FUN FACT*: The unique username (i.e. student number) is not part of the folder names used in the .zip file
+*FUN FACT*: A unique userID (i.e. student number) is not part of the folder names used in the .zip file
 that you get. Let's hope you don't get too any Daan De Jong's or Jan Jansen's in your course!
 
+*FUN FACT 2*: the student name in the folder is apparently stored somewhere in UTF8, then interpreted as CP866. This causes [[mojibake|https://en.wikipedia.org/wiki/Mojibake]].
 
 How do I give feedback?
 =======================
