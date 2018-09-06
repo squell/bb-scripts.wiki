@@ -36,7 +36,6 @@ the feedback for students for whom feedback has already been published; to edit 
 need to go to the individual Submission folder for those students and `Retract` or `Update` the feedback, which
 is a more intensive manual process.
 
-(**TL;DR:** One does not _casually_ press `Publish feedback` for multiple students.)
 
 
 How do I get user information (i.e. email addresses, group info?)
