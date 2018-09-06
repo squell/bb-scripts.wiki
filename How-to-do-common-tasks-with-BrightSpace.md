@@ -10,6 +10,8 @@ very uncommon use case, as it is possible to instruct BrightSpace to only keep t
 
 Select the users/submissions you want to download the submissions from, then hit `Download`
 
+**NOTE**: Selecting 'All students' will only select those shown; so make sure to also select `200 per page` on the bottom of the page. For courses with more than 200 students, there is no way to download them all at once. :(
+
 *FUN FACT*: The unique username (i.e. student number) is not part of the folder names used in the .zip file
 that you get. Let's hope you don't get too any Daan De Jong's or Jan Jansen's in your course!
 
