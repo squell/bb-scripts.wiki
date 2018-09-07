@@ -24,8 +24,8 @@ Follow the steps in the previous question, enter the grades in the spreadsheet, 
 
 Ignore the 'Sample'. Just upload your modified .CSV or .XLSX file.
 
-How do I download assignments as a single zip?
-=============================================
+How do I download multiple assignments as a single zip?
+=======================================================
 `Activities → Assignments`; click on the assignment you want. 
 
 The difference between the `Users`/`Submissions` tabs are minor: the latter allows you to select
