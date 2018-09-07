@@ -2,7 +2,7 @@ Welcome to the bb-scripts wiki!
 
 * For some useful tips on Brightspace (mostly figured out by Engelbert Hubbers), see [[How to do common tasks with Brightspace]].
 
-* If you were a user of `bb-scripts` and want to know how to use the new scripts, see [["migration guide"|Migration guide for previous users of bb-scripts]].
+* If you were a user of `bb-scripts` and want to know how to use the new scripts, see the [["migration guide"|Migration guide for previous users of bb-scripts]].
 
 * To work with these scripts, `git clone https://github.com/squell/bb-scripts`
 
