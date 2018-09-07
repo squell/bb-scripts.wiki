@@ -16,7 +16,7 @@ How to apply the current scripts
 ================================
 Primarily, everything that the old scripts would "Engage Blackboard" for (and suggest you take some coffee) is no longer part of the offered functionality. This means that:
 
-1. `wizard.sh` is not (currently) used: there is less to configure, and you do that by manually editing [[verdeel.sh]].
+1. `wizard.sh` is not (currently) used: there is less to configure, and you do that by **manually configuring** [[verdeel.sh]].
 
 2. `verdeel.sh` can still be used, *but* you have to download the assignments you want to distribute *manually* from Brightspace (see [[verdeel.sh]], and [[How to do common tasks with Brightspace]]). Other changes:
 
