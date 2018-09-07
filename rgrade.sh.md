@@ -28,5 +28,3 @@ When run, it will enter a randomly chosen subdirectory (of the current working d
 > Entering s2.
 > s2$ exit
 > Exiting s2. You have finally finished!
-> $ ~/bb-scripts/rgrade.sh
-> Nothing to do! Grab a beer.
