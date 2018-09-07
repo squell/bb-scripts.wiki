@@ -17,8 +17,8 @@ that you get. Let's hope you don't get too any Daan De Jong's or Jan Jansen's in
 
 *FUN FACT 2*: the student name in the folder is apparently stored somewhere in UTF8, then interpreted as CP866. This causes [[mojibake|https://en.wikipedia.org/wiki/Mojibake]].
 
-How do I give feedback?
-=======================
+How do I give feedback to multiple students at once?
+====================================================
 Re-zip the directory structure you downloaded (in the previous step), after making sure that it
 contains everything that you want to have sent back to the student.
 
