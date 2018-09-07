@@ -1,5 +1,28 @@
 **Treat this page as Wikipedia. The information may be useful, but also dead wrong. If you notice errors, omissions, ambiguities, feel free to edit this.**
 
+How do I get user information (i.e. email addresses, group info?)
+=================================================================
+`Administration → Grades → Enter Grades`: then `Export`
+
+Select the fields you want. The *Org Defined ID* and *Username* seem to be identical
+(both are basically the student number with a hashtag in front), so just pick one.
+
+Under *Grade Values*, do not select anything that has a (?) behind it.
+
+Under *User Details*, just tick everything.
+
+Then select, under _Choose Grades To Export_, any grade items you might want as well.
+
+Then hit `Export to CSV` or `Export to Excel`.
+
+
+How to enter many grades at once?
+=================================
+Follow the steps in the previous question, enter the grades in the spreadsheet, then:
+
+`Administration → Grades → Enter Grades`: `Import`
+
+Ignore the 'Sample'. Just upload your modified .CSV or .XLSX file.
 How do I download assignments as a single zip?
 =============================================
 `Activities → Assignments`; click on the assignment you want. 
@@ -33,29 +56,3 @@ you need to press `Publish feedback` as well. However, after that point, re-uplo
 the feedback for students for whom feedback has already been published; to edit feedback for those students,
 need to go to the individual Submission folder for those students and `Retract` or `Update` the feedback, which
 is a more intensive manual process.
-
-
-
-How do I get user information (i.e. email addresses, group info?)
-=================================================================
-`Administration → Grades → Enter Grades`: then `Export`
-
-Select the fields you want. The *Org Defined ID* and *Username* seem to be identical
-(both are basically the student number with a hashtag in front), so just pick one.
-
-Under *Grade Values*, do not select anything that has a (?) behind it.
-
-Under *User Details*, just tick everything.
-
-Then select, under _Choose Grades To Export_, any grade items you might want as well.
-
-Then hit `Export to CSV` or `Export to Excel`.
-
-
-How to enter many grades at once?
-=================================
-Follow the steps in the previous question, enter the grades in the spreadsheet, then:
-
-`Administration → Grades → Enter Grades`: `Import`
-
-Ignore the 'Sample'. Just upload your modified .CSV or .XLSX file.
