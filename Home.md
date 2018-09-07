@@ -4,7 +4,7 @@ Welcome to the bb-scripts wiki!
 
 * If you were a user of `bb-scripts` and want to know how to use the new scripts, see the [["migration guide"|Migration guide for previous users of bb-scripts]].
 
-* To work with these scripts, `git clone https://github.com/squell/bb-scripts`
+* To obtain the scripts, `git clone https://github.com/squell/bb-scripts`.
 
 * If you consider yourself an advanced user or want to modify these scripts, there is some rudimentary documentation. The call-graph of these scripts is visualized below:
 
