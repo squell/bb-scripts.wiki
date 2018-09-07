@@ -1,4 +1,4 @@
-**As they say on Wikipedia: _be bold._ If you notice errors, omissions, ambiguities, edit this.**
+**Treat this page as Wikipedia. The information may be useful, but also dead wrong. If you notice errors, omissions, ambiguities, feel free to edit this.**
 
 How do I download assignments as a single zip?
 =============================================
