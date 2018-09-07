@@ -24,9 +24,7 @@ contains everything that you want to have sent back to the student.
 
 `Activities → Assignments`; click on the assignment you want to provide feedback
 
-Hit `Add Feedback files`.
-
-Drop the .zip in there and you will be done.
+Hit `Add Feedback files`. Drop the .zip in there.
 
 *NOTE*: Giving feedback is distinct from entering grades. Read below on how to do that.
 
