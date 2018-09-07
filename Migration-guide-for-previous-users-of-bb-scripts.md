@@ -23,7 +23,7 @@ Primarily, everything that the old scripts would "Engage Blackboard" for (and su
    * Grading assistants no longer get the `s123456.txt` text files, where they would enter grades. They do get a `#comments.txt` file, containing the comments students entered in Brightspace for the submission.
    * The old scripts allowed you to assign a fixed teaching assistant for groups of students, so they would be graded by the same assistant every week. Simply using Brightspace groups (I think) offers a nicer way to do this.
 
-3. There is no `s123456.txt` file, so there is not an "obvious" place to put feedback and grades. On the other hand, Brightspace supports any type of feedback by allowing you to sending *files* back to individual students (see [[How to do common tasks with Brightspace]]). So you simply need to decide on how to do feedback. Some suggestions:
+3. There is no `s123456.txt` file, so there is not an "obvious" place to put feedback and grades. On the other hand, Brightspace supports any type of feedback by allowing you to send *files* back to individual students (see [[How to do common tasks with Brightspace]]). So you simply need to decide on how to do feedback. Some suggestions:
 
    * Create a file called 'feedback.txt' or some such.
    * Put comments into the source code that students have submitted.
