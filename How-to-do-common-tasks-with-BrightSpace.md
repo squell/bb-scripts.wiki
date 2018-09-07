@@ -23,6 +23,7 @@ Follow the steps in the previous question, enter the grades in the spreadsheet, 
 `Administration → Grades → Enter Grades`: `Import`
 
 Ignore the 'Sample'. Just upload your modified .CSV or .XLSX file.
+
 How do I download assignments as a single zip?
 =============================================
 `Activities → Assignments`; click on the assignment you want. 
