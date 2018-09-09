@@ -22,7 +22,8 @@ Follow the steps in the previous question, enter the grades in the spreadsheet, 
 
 `Administration → Grades → Enter Grades`: `Import`
 
-Ignore the 'Sample'. Just upload your modified .CSV or .XLSX file.
+**NOTE** If you upload a .CSV file, you need to modify the column names, or Brightspace will not accept it; you need
+to remove the stuff between angle brackets (i.e. `<Numeric MaxPoints:...>`). *Strange*.
 
 How do I download multiple assignments as a single zip?
 =======================================================
