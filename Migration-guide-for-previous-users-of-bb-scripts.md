@@ -33,6 +33,8 @@ Primarily, everything that the old scripts would "Engage Blackboard" for (and su
 
    *Do make sure that you do not accidentally send students files that you do not want them to see, such as object files that result from program compilation!*
 
+    * In case you do want to use the old method of emailing students their assignments, make sure you also have downloaded a exported CSV file containing grade information; in that case, you can use [[feedback.sh]].
+
 So, this is slightly (but only *slightly*) more work than in the old version, but for the time being it is also a good way for teaching assistants to become familiar with Brightspace.
 
 Future work
