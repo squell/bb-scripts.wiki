@@ -22,7 +22,7 @@ Follow the steps in the previous question, enter the grades in the spreadsheet, 
 
 `Administration → Grades → Enter Grades`: `Import`
 
-**NOTE** If you upload a .CSV file, you need to modify the column names, or Brightspace will not accept it; you need
+**NOTE** If you use a .CSV file, you *need* to modify the column names, or Brightspace will not accept it; you need
 to remove the stuff between angle brackets (i.e. `<Numeric MaxPoints:...>`). *Strange*.
 
 How do I download multiple assignments as a single zip?
@@ -51,7 +51,7 @@ contains everything that you want to have sent back to the student.
 
 Hit `Add Feedback files`. Drop the .zip in there.
 
-*NOTE*: Giving feedback is distinct from entering grades. Read below on how to do that.
+*NOTE*: Giving feedback is distinct from entering grades. Read above on how to do that.
 
 **IMPORTANT**: This will put the feedback into "Draft" status. To make sure your students see the feedback,
 you need to press `Publish feedback` as well. However, after that point, re-uploading a .zip will not change
