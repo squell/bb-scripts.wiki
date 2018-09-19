@@ -40,7 +40,7 @@ Select the users/submissions you want to download the submissions from, then hit
 *FUN FACT*: A unique userID (i.e. student number) is not part of the folder names used in the .zip file
 that you get. Let's hope you don't get too any Daan De Jong's or Jan Jansen's in your course!
 
-*FUN FACT 2*: the student name in the folder is apparently stored somewhere in UTF8, then interpreted as CP866. This causes [[mojibake|https://en.wikipedia.org/wiki/Mojibake]]. One work-around on Linux is to set the locale temporarily to POSIX before unzipping, e.g. `(export LC_CTYPE=POSIX; unzip file)`.
+*FUN FACT 2*: the student name in the folder is apparently stored somewhere in UTF8, then interpreted as CP866. This causes [[mojibake|https://en.wikipedia.org/wiki/Mojibake]]. One work-around on Linux is use 7zip (`7za`) instead of `unzip` to unpack the zip.
 
 How do I give feedback to multiple students at once?
 ====================================================
