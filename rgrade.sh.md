@@ -28,3 +28,5 @@ When run, it will enter a randomly chosen subdirectory (of the current working d
 > Entering s2.
 > s2$ exit
 > Exiting s2. You have finally finished!
+
+protip: if you run `rgrade.sh` with a `vim`my editor you can do: `:cq` to exit with an exit code different than `0`.
