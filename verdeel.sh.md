@@ -12,6 +12,8 @@ There are two things you **need** to edit in this script.
 
 1. A list of teaching assistants and their email addresses. Use the syntax provided. Note that names for teaching assistants are just aliases and not shown to students (and should be valid folder names)
 
+   If you put students into groups in Brightspace, and want each group to be sent to a specific teaching assistant, use that group's name as the alias here. ([See issue #63](https://github.com/squell/bb-scripts/issues/63))
+
 2. A "SUBJECT" line which will be used in emails sent by this script to your teaching assistants. This is a good place to put your course name.
 
 Description
