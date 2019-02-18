@@ -51,7 +51,7 @@ contains everything that you want to have sent back to the student.
 
 Hit `Add Feedback files`. Drop the .zip in there.
 
-*NOTE*: Giving feedback is distinct from entering grades. Read above on how to do that.
+*NOTE*: Giving feedback is distinct from entering grades. Read above on how to do that. (It seems that uploading feedback to an assignment resets the grade for that assignment?? Will investigate further after 24/02/19 - MareinK)
 
 **IMPORTANT**: This will put the feedback into "Draft" status. To make sure your students see the feedback,
 you need to press `Publish feedback` as well. However, after that point, re-uploading a .zip will not change
