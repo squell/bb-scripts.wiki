@@ -51,7 +51,9 @@ contains everything that you want to have sent back to the student.
 
 Hit `Add Feedback files`. Drop the .zip in there.
 
-*NOTE*: Giving feedback is distinct from entering grades. Read above on how to do that. (It seems that uploading feedback to an assignment resets the grade for that assignment?? Will investigate further after 24/02/19 - MareinK)
+*NOTE*: Giving feedback is distinct from entering grades. Read above on how to do that.
+
+*NOTE*: For some reason, if a submission already has a grade, that grade gets removed when uploading feedback for that submission. Perhaps there is some way to include a grade in the feedback package so that it doesn't get removed but instead gets set to that new grade? For now, it seems that the feedback package should be uploaded first and the grades CSV second.
 
 **IMPORTANT**: This will put the feedback into "Draft" status. To make sure your students see the feedback,
 you need to press `Publish feedback` as well. However, after that point, re-uploading a .zip will not change
